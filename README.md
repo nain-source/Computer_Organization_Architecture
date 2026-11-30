@@ -17,7 +17,7 @@ This repository contains lab implementations using Verilog, ModelSim, Logisim, a
 | Lab 09 | Register File Design | Completed |
 | Lab 10 | Single-Cycle Datapath Design | Completed |
 | Lab 11 | RISC-V Data Memory Design | Completed |
-| Lab 12 | To be added | Pending |
+| Lab 12 | Control Unit Implementation using FSMs | Completed |
 | Lab 13 | To be added | Pending |
 
 ## Tools
