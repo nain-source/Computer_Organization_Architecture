@@ -18,7 +18,7 @@ This repository contains lab implementations using Verilog, ModelSim, Logisim, a
 | Lab 10 | Single-Cycle Datapath Design | Completed |
 | Lab 11 | RISC-V Data Memory Design | Completed |
 | Lab 12 | Control Unit Implementation using FSMs | Completed |
-| Lab 13 | To be added | Pending |
+| Lab_13 | Single-Cycle RISC-V Processor in Verilog and Logisim | Completed |
 
 ## Tools
 
@@ -26,7 +26,7 @@ This repository contains lab implementations using Verilog, ModelSim, Logisim, a
 - Logisim for digital circuit design and simulation
 - Venus for RISC-V assembly execution
 
-Open the README inside a lab folder for its task list, source-file map, and instructions for running the work. Lab 10 includes additional steps for loading the instruction ROM and manually applying the datapath control signals.
+Open the README inside a lab folder for its task list, source-file map, and instructions for running the work. Lab 10 includes additional steps for loading the instruction ROM and manually applying the datapath control signals. Lab 13 includes the integrated processor, a Verilog testbench and separate program files for ModelSim and Logisim.
 
 ## ModelSim Setup
 
